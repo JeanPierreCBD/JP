@@ -462,8 +462,10 @@ https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XZFBcW3L/Polish-20261110-135908132.jpg" group-title="INTERNACIONAL",DISCOVERY ID 
 http://209.45.101.130:8040/play/a05x/index.m3u8
 
-
-
+#EXTINF:-1,TyC Sports 🇦🇷
+#EXTVLCOPT:http-referrer=https://play.tycsports.com/
+#EXTVLCOPT:http-origin=https://play.tycsports.com
+https://live-genoa.tycsports.com/tyc24/index.m3u8
 
 ::#EXTINF:-1 tvg-logo="LOGO" group-title="CATEGORIA",Nombre del canal
 
