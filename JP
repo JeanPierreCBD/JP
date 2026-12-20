@@ -394,17 +394,20 @@ https://s2.bufaloweb.com/bufalo24/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Discovery_Kids_Logo_%281997%29.png" group-title="bufalo1",Discovery Kids
 https://s2.bufaloweb.com/bufalo21/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Disney_Junior_2019_logo.png/500px-Disney_Junior_2019_logo.png" group-title="bufalo1",Disney Jr
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/48/DisneyJr3Dver.png/revision/latest/scale-to-width-down/1000?cb=20240601030018" group-title="bufalo1",Disney Jr
 https://s2.bufaloweb.com/bufalo19/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports.png" group-title="bufalo1",DSports 1
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/24/DSports_2022.png/revision/latest?cb=20221114235431&path-prefix=es" group-title="bufalo1",DSports
 https://s2.bufaloweb.com/bufalo9/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports_2.png" group-title="bufalo1",DSports 2
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/DSports_2_2022.png/revision/latest?cb=20221115002249&path-prefix=es" group-title="bufalo1",DSports 2
 https://s2.bufaloweb.com/bufalo10/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports_Plus.png" group-title="bufalo1",DSports+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/DSports_%2B_2022.png/revision/latest?cb=20221115002318&path-prefix=es" group-title="bufalo1",DSports+
 https://s2.bufaloweb.com/bufalo11/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN
+https://s2.bufaloweb.com/bufalo3/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 2
 https://s2.bufaloweb.com/bufalo4/tracks-v1a1/mono.ts.m3u8
@@ -423,9 +426,6 @@ https://s2.bufaloweb.com/bufalo8/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 7
 https://s2.bufaloweb.com/bufalo12/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN Colombia
-https://s2.bufaloweb.com/bufalo3/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="bufalo1",Eventos Deportivos
 https://s2.bufaloweb.com/bufalo51/tracks-v1a1/mono.ts.m3u8
@@ -451,22 +451,22 @@ https://s2.bufaloweb.com/bufalo29/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="bufalo1",Nickelodeon
 https://s2.bufaloweb.com/bufalo20/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_RCN_logo.svg/500px-Canal_RCN_logo.svg.png" group-title="bufalo1",RCN
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Canal_RCN_2023-present.svg/revision/latest?cb=20261101012643" group-title="bufalo1",RCN
 https://s2.bufaloweb.com/bufalo23/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Space_logo.svg/500px-Space_logo.svg.png" group-title="bufalo1",Space
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Space_%28LatAm%29_2013.svg/revision/latest?cb=20151205150840" group-title="bufalo1",Space
 https://s2.bufaloweb.com/bufalo17/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="bufalo1",TNT
 https://s2.bufaloweb.com/bufalo18/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/TyC_Sports_logo.svg/500px-TyC_Sports_logo.svg.png" group-title="bufalo1",TyC Sports
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/TyCSports2026.svg/revision/latest?cb=20260601172151&path-prefix=es" group-title="bufalo1",TyC Sports
 https://s2.bufaloweb.com/bufalo13/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Win_Sports_logo.svg/500px-Win_Sports_logo.svg.png" group-title="bufalo1",Win Sports
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/WinSports2024.svg/revision/latest/scale-to-width-down/1000?cb=20240716031620&path-prefix=es" group-title="bufalo1",Win Sports
 https://s2.bufaloweb.com/bufalo55/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Win_Sports_logo.svg/500px-Win_Sports_logo.svg.png" group-title="bufalo1",Win Sports+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Win%2BFutbol2024.svg/revision/latest/scale-to-width-down/1000?cb=20240716031751&path-prefix=es" group-title="bufalo1",Win Sports+
 https://s2.bufaloweb.com/bufalo56/tracks-v1a1/mono.ts.m3u8
 
 
