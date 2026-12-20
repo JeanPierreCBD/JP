@@ -12,170 +12,315 @@ https://nortel.cdn.rcs.net.ar/mnp/ogyv7712m4k7000000810xsk8utl0vak/output.mpd
 ::#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/previews/017/043/319/non_2x/wrench-isometric-3d-illustration-vector.jpg" group-title="PRUEBAS",PRUEBA 4
 
 
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
+# Lista IPTV — Bufaloweb
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
+#EXTINF:-1 group-title="Bufaloweb",Bufalo 14 (Pantalla negra)
+https://s2.bufaloweb.com/bufalo14/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Bufalo 52 (Error de reproducción)
+https://s2.bufaloweb.com/bufalo52/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Caracol TV
+https://s2.bufaloweb.com/bufalo22/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Cinemax
+https://s2.bufaloweb.com/bufalo2/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Comedy Central
+https://s2.bufaloweb.com/bufalo25/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Discovery
+https://s2.bufaloweb.com/bufalo24/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="BRASIL",A&E | BRASIL
-http://190.83.85.68:80/ae/index.m3u8
-#EXTINF:-1 group-title="BRASIL",AMC | BRASIL
-http://190.83.85.68:80/amc/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Animal Planet | BRASIL
-http://190.83.85.68:80/animal_planet/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Arte 1 | BRASIL
-http://190.83.85.68:80/arte_1/index.m3u8
-#EXTINF:-1 group-title="BRASIL",AXN | BRASIL
-http://190.83.85.68:80/axn/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Band | BRASIL
-http://190.83.85.68:80/band/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Band News | BRASIL
-http://190.83.85.68:80/band_news/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Band Sports | BRASIL
-http://190.83.85.68:80/band_sports/index.m3u8
-#EXTINF:-1 group-title="BRASIL",CAZE TV HD | BRASIL
-http://190.83.85.68/caze_tv/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Cinemax | BRASIL
-http://190.83.85.68:80/cinemax/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Curta! | BRASIL
-http://190.83.85.68:80/curta/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Discovery Channel | BRASIL
-http://190.83.85.68:80/discovery/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Discovery Kids | BRASIL
-http://190.83.85.68:80/discovery_kids/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Discovery Science | BRASIL
-http://190.83.85.68:80/discovery_science/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Discovery Turbo | BRASIL
-http://190.83.85.68:80/discovery_turbo/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Discovery World | BRASIL
-http://190.83.85.68:80/discovery_world/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Discovery ıd | BRASIL
-http://190.83.85.68:80/id/index.m3u8
-#EXTINF:-1 group-title="BRASIL",ESPN | BRASIL
-http://190.83.85.68:80/espn/index.m3u8
-#EXTINF:-1 group-title="BRASIL",ESPN 2 | BRASIL
-http://190.83.85.68:80/espn2/index.m3u8
-#EXTINF:-1 group-title="BRASIL",ESPN 3 | BRASIL
-http://190.83.85.68:80/espn3/index.m3u8
-#EXTINF:-1 group-title="BRASIL",ESPN 4 | BRASIL
-http://190.83.85.68:80/espn4/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Fox Sports 2 | BRASIL
-http://190.83.85.68:80/fox_sports_2/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Globo | BRASIL
-http://190.83.85.68:80/globo/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Globo News | BRASIL
-http://190.83.85.68:80/globo_news/index.m3u8
-#EXTINF:-1 group-title="BRASIL",GNT | BRASIL
-http://190.83.85.68:80/gnt/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HGTV | BRASIL
-http://190.83.85.68:80/hgtv/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO | BRASIL
-http://190.83.85.68:80/hbo/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO 2 | BRASIL
-http://190.83.85.68:80/hbo2/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO Family | BRASIL
-http://190.83.85.68:80/hbo_family/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO Mundi | BRASIL
-http://190.83.85.68:80/hbo_mundi/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO Plus | BRASIL
-http://190.83.85.68:80/hbo_plus/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO Pop | BRASIL
-http://190.83.85.68:80/hbo_pop/index.m3u8
-#EXTINF:-1 group-title="BRASIL",HBO Xtreme | BRASIL
-http://190.83.85.68:80/hbo_xtreme/index.m3u8
-#EXTINF:-1 group-title="BRASIL",History | BRASIL
-http://190.83.85.68:80/history/index.m3u8
-#EXTINF:-1 group-title="BRASIL",History 2 | BRASIL
-http://190.83.85.68:80/h2/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Megapix | BRASIL
-http://190.83.85.68:80/megapix/index.m3u8
-#EXTINF:-1 group-title="BRASIL",OFF | BRASIL
-http://190.83.85.68:80/off/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Record News | BRASIL
-http://190.83.85.68:80/record_news/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Record TV | BRASIL
-http://190.83.85.68:80/record/index.m3u8
-#EXTINF:-1 group-title="BRASIL",RedeTV! | BRASIL
-http://190.83.85.68:80/rede_tv/index.m3u8
-#EXTINF:-1 group-title="BRASIL",SBT | BRASIL
-http://190.83.85.68:80/sbt/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Sony Channel | BRASIL
-http://190.83.85.68:80/sony/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Space | BRASIL
-http://190.83.85.68:80/space/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Studio Universal | BRASIL
-http://190.83.85.68:80/studiouniversal/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TCM | BRASIL
-http://190.83.85.68:80/tcm/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Telecine Pipoca | BRASIL
-http://190.83.85.68:80/telecine_pipoca/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TLC | BRASIL
-http://190.83.85.68:80/tlc/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TNT | BRASIL
-http://190.83.85.68:80/tnt/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TNT Novelas | BRASIL
-http://190.83.85.68:80/tnt_novelas/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TNT Series | BRASIL
-http://190.83.85.68:80/tnt_series/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TV Brasil | BRASIL
-http://190.83.85.68:80/tv_brasil/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TV Cultura | BRASIL
-http://190.83.85.68:80/cultura/index.m3u8
-#EXTINF:-1 group-title="BRASIL",TV Gazeta | BRASIL
-http://190.83.85.68:80/gazeta/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Viva | BRASIL
-http://190.83.85.68:80/viva/index.m3u8
-#EXTINF:-1 group-title="BRASIL",Warner Channel | BRASIL
-http://190.83.85.68:80/warner/index.m3u8
+#EXTINF:-1 group-title="Bufaloweb",Discovery Kids
+https://s2.bufaloweb.com/bufalo21/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Disney Jr
+https://s2.bufaloweb.com/bufalo19/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",DSports
+https://s2.bufaloweb.com/bufalo9/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",DSports 2
+https://s2.bufaloweb.com/bufalo10/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",DSports+
+https://s2.bufaloweb.com/bufalo11/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN 2
+https://s2.bufaloweb.com/bufalo4/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN 3
+https://s2.bufaloweb.com/bufalo5/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN 4
+https://s2.bufaloweb.com/bufalo6/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN 5
+https://s2.bufaloweb.com/bufalo7/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN 6
+https://s2.bufaloweb.com/bufalo8/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN 7
+https://s2.bufaloweb.com/bufalo12/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",ESPN Colombia
+https://s2.bufaloweb.com/bufalo3/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Eventos Deportivos
+https://s2.bufaloweb.com/bufalo51/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Evil Angel
+https://s2.bufaloweb.com/bufalo27/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",HBO
+https://s2.bufaloweb.com/bufalo15/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 xui-id="118272" tvg-id="" tvg-name="AR | DTV SPORTS HD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",AR | D SPORTS HD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDEXj5DZxsJSjE2wJyLwNLXJvFswacChCZp-R8bLGVm2i
-#EXTINF:-1 xui-id="118273" tvg-id="" tvg-name="AR | DTV SPORTS HD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",AR | D SPORTS HD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDBRzbplefMCjwN7jLyzyGzaSAwZ9nUz5SbuoB1VxrMQT
-#EXTINF:-1 xui-id="118277" tvg-id="" tvg-name="AR | DTV SPORTS 2 FHD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",AR | D SPORTS 2 FHD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDJM70Es4cGCc7PNqVmbIq4LwGJsyc0ylTnDY3v4SQCjv
-#EXTINF:-1 xui-id="118282" tvg-id="" tvg-name="AR | DTV SPORTS+ FHD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",AR | D SPORTS+ FHD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDGIPhEz5hOQOZpERae0mUq8DjKtozoc0HUxv-rVuy0ai
+#EXTINF:-1 group-title="Bufaloweb",HBO 2
+https://s2.bufaloweb.com/bufalo1/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 xui-id="118270" tvg-id="" tvg-name="CO | DTV SPORTS HD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",CO | D SPORTS HD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDGzr4C1nBzp6qMuC09kbYstht9DFrL-KvoVqv5tPZtQH
-#EXTINF:-1 xui-id="118271" tvg-id="" tvg-name="CO | DTV SPORTS FHD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",CO | D SPORTS FHD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDPkWaNxyiFQhbUvz5zqJnW43DqDTCpIE8q7TZqNs1fab
-#EXTINF:-1 xui-id="118278" tvg-id="" tvg-name="CO | DTV SPORTS 2 FHD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",CO | D SPORTS 2 FHD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDDo_MjI4FdxZx_GaRZSLmVwa65htR3hPN9WlNEdmWi76
-#EXTINF:-1 xui-id="118284" tvg-id="" tvg-name="CO | DTV SPORTS+ FHD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",CO | D SPORTS+ FHD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDMW1RYNfGSujfyNR6WoTSuPsCm0W_bG2wJOQXCQRjfXb
+#EXTINF:-1 group-title="Bufaloweb",HBO Family
+https://s2.bufaloweb.com/bufalo16/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 xui-id="118274" tvg-id="" tvg-name="EC | DTV SPORTS HD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",EC | D SPORTS HD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDCxt39M3-zRRslloqIGqenyF1Ho-Z3A_3opkWMLEVSHP
-#EXTINF:-1 xui-id="118275" tvg-id="" tvg-name="EC | DTV SPORTS HD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",EC | D SPORTS HD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDHUisoA0Xrj9gaj7Yy3A_5SMUc50KKZlSrFwiwykorp5
-#EXTINF:-1 xui-id="118280" tvg-id="" tvg-name="EC | DTV SPORTS 2 FHD" tvg-logo="http://supertele.xyz:8080/images/9EjxoijIUtC4MSv62C087TEcVX15hxNUbStS4IV_RBF1Qe3EdAXBGkCLvBxcNpLV.png" group-title="D SPORTS",EC | D SPORTS 2 FHD
-http://supertele.xyz:8080/play/ByAAUSwlAfHqd2alnH4GDEqyu297CyJGIhAt7bie5wz3obDsLK5U7Z9CyNloW1gQ
+#EXTINF:-1 group-title="Bufaloweb",History
+https://s2.bufaloweb.com/bufalo26/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",National Geographic
+https://s2.bufaloweb.com/bufalo29/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Nickelodeon
+https://s2.bufaloweb.com/bufalo20/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",RCN
+https://s2.bufaloweb.com/bufalo23/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Space
+https://s2.bufaloweb.com/bufalo17/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",TNT
+https://s2.bufaloweb.com/bufalo18/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",TyC Sports
+https://s2.bufaloweb.com/bufalo13/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Win Sports
+https://s2.bufaloweb.com/bufalo55/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Bufaloweb",Win Sports+
+https://s2.bufaloweb.com/bufalo56/tracks-v1a1/mono.ts.m3u8
 
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 28
+::https://s2.bufaloweb.com/bufalo28/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 30
+::https://s2.bufaloweb.com/bufalo30/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 31
+::https://s2.bufaloweb.com/bufalo31/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 32
+::https://s2.bufaloweb.com/bufalo32/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 33
+::https://s2.bufaloweb.com/bufalo33/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 34
+::https://s2.bufaloweb.com/bufalo34/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 35
+::https://s2.bufaloweb.com/bufalo35/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 36
+::https://s2.bufaloweb.com/bufalo36/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 37
+::https://s2.bufaloweb.com/bufalo37/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 38
+::https://s2.bufaloweb.com/bufalo38/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 39
+::https://s2.bufaloweb.com/bufalo39/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 40
+::https://s2.bufaloweb.com/bufalo40/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 41
+::https://s2.bufaloweb.com/bufalo41/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 42
+::https://s2.bufaloweb.com/bufalo42/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 43
+::https://s2.bufaloweb.com/bufalo43/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 44
+::https://s2.bufaloweb.com/bufalo44/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 45
+::https://s2.bufaloweb.com/bufalo45/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 46
+::https://s2.bufaloweb.com/bufalo46/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 47
+::https://s2.bufaloweb.com/bufalo47/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 48
+::https://s2.bufaloweb.com/bufalo48/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 49
+::https://s2.bufaloweb.com/bufalo49/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 50
+::https://s2.bufaloweb.com/bufalo50/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 53
+::https://s2.bufaloweb.com/bufalo53/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 54
+::https://s2.bufaloweb.com/bufalo54/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 57
+::https://s2.bufaloweb.com/bufalo57/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 58
+::https://s2.bufaloweb.com/bufalo58/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 59
+::https://s2.bufaloweb.com/bufalo59/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 60
+::https://s2.bufaloweb.com/bufalo60/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 61
+::https://s2.bufaloweb.com/bufalo61/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 62
+::https://s2.bufaloweb.com/bufalo62/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 63
+::https://s2.bufaloweb.com/bufalo63/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 64
+::https://s2.bufaloweb.com/bufalo64/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 65
+::https://s2.bufaloweb.com/bufalo65/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 66
+::https://s2.bufaloweb.com/bufalo66/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 67
+::https://s2.bufaloweb.com/bufalo67/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 68
+::https://s2.bufaloweb.com/bufalo68/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 69
+::https://s2.bufaloweb.com/bufalo69/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 70
+::https://s2.bufaloweb.com/bufalo70/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 71
+::https://s2.bufaloweb.com/bufalo71/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 72
+::https://s2.bufaloweb.com/bufalo72/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 73
+::https://s2.bufaloweb.com/bufalo73/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 74
+::https://s2.bufaloweb.com/bufalo74/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 75
+::https://s2.bufaloweb.com/bufalo75/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 76
+::https://s2.bufaloweb.com/bufalo76/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 77
+::https://s2.bufaloweb.com/bufalo77/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 78
+::https://s2.bufaloweb.com/bufalo78/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 79
+::https://s2.bufaloweb.com/bufalo79/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 80
+::https://s2.bufaloweb.com/bufalo80/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 81
+::https://s2.bufaloweb.com/bufalo81/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 82
+::https://s2.bufaloweb.com/bufalo82/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 83
+::https://s2.bufaloweb.com/bufalo83/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 84
+::https://s2.bufaloweb.com/bufalo84/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 85
+::https://s2.bufaloweb.com/bufalo85/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 86
+::https://s2.bufaloweb.com/bufalo86/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 87
+::https://s2.bufaloweb.com/bufalo87/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 88
+::https://s2.bufaloweb.com/bufalo88/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 89
+::https://s2.bufaloweb.com/bufalo89/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 90
+::https://s2.bufaloweb.com/bufalo90/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 91
+::https://s2.bufaloweb.com/bufalo91/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 92
+::https://s2.bufaloweb.com/bufalo92/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 93
+::https://s2.bufaloweb.com/bufalo93/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 94
+::https://s2.bufaloweb.com/bufalo94/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 95
+::https://s2.bufaloweb.com/bufalo95/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 96
+::https://s2.bufaloweb.com/bufalo96/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 97
+::https://s2.bufaloweb.com/bufalo97/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 98
+::https://s2.bufaloweb.com/bufalo98/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 99
+::https://s2.bufaloweb.com/bufalo99/tracks-v1a1/mono.ts.m3u8
+
+::#EXTINF:-1 group-title="Bufaloweb",Bufalo 100
+::https://s2.bufaloweb.com/bufalo100/tracks-v1a1/mono.ts.m3u8
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
+#                         Lista IPTV
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
 #EXTINF:-1 group-title="VEVO",VEVO 70 80 | VEVO
 https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jlzlygsoesvmj/Vevo70sand80s_GB.m3u8
 #EXTINF:-1 group-title="VEVO",VEVO 90 | VEVO
@@ -186,16 +331,12 @@ https://d1ktssaxrjabsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xpcm3pisx9sj8/VevoRetro_ES.m3u8
 #EXTINF:-1 group-title="VEVO",VEVO R B | VEVO
 https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
+#                         Lista IPTV
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
 
-
-
-
-
-
-#EXTINF:-1,TyC Sports 🇦🇷
-#EXTVLCOPT:http-referrer=https://play.tycsports.com/
-#EXTVLCOPT:http-origin=https://play.tycsports.com
-https://live-genoa.tycsports.com/tyc24/index.m3u8
 
 
 
