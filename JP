@@ -16,6 +16,15 @@
 #                           Lista IPTV
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png" group-title="Deportes Argentina",ESPN Premium Arg
+https://nortel.cdn.rcs.net.ar/mnp/k5ponh1vs9tpet3c1mbh00000811lgzw/output.mpd
+#EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/tnt-sports-premium4090.logowik.com.webp" group-title="Deportes Argentina",TNT Sports Premium Arg
+https://nortel.cdn.rcs.net.ar/mnp/ogyv7712m4k7000000810xsk8utl0vak/output.mpd
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
+#                           Lista IPTV
+# ═══════════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════════════
 #EXTINF:0 tvg-id="ENT Channel" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp", ENT Channel
 #EXTVLCOPT:network-caching=1000
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
@@ -40,15 +49,6 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/mast
 #EXTINF:0 tvg-id="ENT Comedy" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-comedy.png", ENT Comedy
 #EXTVLCOPT:network-caching=1000
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
-# ═══════════════════════════════════════════════════════════════
-# ═══════════════════════════════════════════════════════════════
-#                           Lista IPTV
-# ═══════════════════════════════════════════════════════════════
-# ═══════════════════════════════════════════════════════════════
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png" group-title="Deportes Argentina",ESPN Premium Arg
-https://nortel.cdn.rcs.net.ar/mnp/k5ponh1vs9tpet3c1mbh00000811lgzw/output.mpd
-#EXTINF:-1 tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_03/large.TNTSportsCL.png.16208cc25cd2cc1c1270c36c2f44986a.png" group-title="Deportes Argentina",TNT Sports Premium Arg
-https://nortel.cdn.rcs.net.ar/mnp/ogyv7712m4k7000000810xsk8utl0vak/output.mpd
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
 # Lista IPTV — Bufaloweb
