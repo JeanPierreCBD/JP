@@ -45,9 +45,9 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.
 #                           Lista IPTV
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
-#EXTINF:-1 group-title="Deportes Argentina",ESPN Premium Arg
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png" group-title="Deportes Argentina",ESPN Premium Arg
 https://nortel.cdn.rcs.net.ar/mnp/k5ponh1vs9tpet3c1mbh00000811lgzw/output.mpd
-#EXTINF:-1 group-title="Deportes Argentina",TNT Sports Premium Arg
+#EXTINF:-1 tvg-logo="https://www.gtd.cl/documents/862366/16253341/TntSportsPremium.jpg/8c93110a-7a4e-0f4e-6138-19a59b44fd8a?t=1771872214509" group-title="Deportes Argentina",TNT Sports Premium Arg
 https://nortel.cdn.rcs.net.ar/mnp/ogyv7712m4k7000000810xsk8utl0vak/output.mpd
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
@@ -358,15 +358,15 @@ https://s2.bufaloweb.com/bufalo100/tracks-v1a1/mono.ts.m3u8
 #                         Lista IPTV
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
-#EXTINF:-1 group-title="VEVO",VEVO 70 80 | VEVO
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/20/1/vevo-logo-png_seeklogo-209447.png" group-title="VEVO",VEVO 70 80 | VEVO
 https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jlzlygsoesvmj/Vevo70sand80s_GB.m3u8
-#EXTINF:-1 group-title="VEVO",VEVO 90 | VEVO
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/20/1/vevo-logo-png_seeklogo-209447.png" group-title="VEVO",VEVO 90 | VEVO
 https://d1cj21il6keqa2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1jatv2dap12i7/playlist.m3u8
-#EXTINF:-1 group-title="VEVO",VEVO POP | VEVO
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/20/1/vevo-logo-png_seeklogo-209447.png" group-title="VEVO",VEVO POP | VEVO
 https://d1ktssaxrjabsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1vshdbah8e4f8/playlist.m3u8
-#EXTINF:-1 group-title="VEVO",VEVO RETRO | VEVO
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/20/1/vevo-logo-png_seeklogo-209447.png" group-title="VEVO",VEVO RETRO | VEVO
 https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xpcm3pisx9sj8/VevoRetro_ES.m3u8
-#EXTINF:-1 group-title="VEVO",VEVO R B | VEVO
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/20/1/vevo-logo-png_seeklogo-209447.png" group-title="VEVO",VEVO R B | VEVO
 https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
