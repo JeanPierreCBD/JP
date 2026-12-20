@@ -373,100 +373,100 @@ https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8
 #                         Lista IPTV
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
-#EXTINF:-1 group-title="Bufaloweb",Bufalo 14 (Pantalla negra)
+#EXTINF:-1 group-title="bufalo1",Bufalo 14 (Pantalla negra)
 https://s2.bufaloweb.com/bufalo14/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Bufaloweb",Bufalo 52 (Error de reproducción)
+#EXTINF:-1 group-title="bufalo1",Bufalo 52 (Error de reproducción)
 https://s2.bufaloweb.com/bufalo52/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/LogoCaracolTV2017.png" group-title="Bufaloweb",Caracol TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/LogoCaracolTV2017.png" group-title="bufalo1",Caracol TV
 https://s2.bufaloweb.com/bufalo22/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Cinemax_logo.svg/500px-Cinemax_logo.svg.png" group-title="Bufaloweb",Cinemax
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Cinemax_logo.svg/500px-Cinemax_logo.svg.png" group-title="bufalo1",Cinemax
 https://s2.bufaloweb.com/bufalo2/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Comedy_Central_logo.svg/500px-Comedy_Central_logo.svg.png" group-title="Bufaloweb",Comedy Central
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Comedy_Central_logo.svg/500px-Comedy_Central_logo.svg.png" group-title="bufalo1",Comedy Central
 https://s2.bufaloweb.com/bufalo25/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Discovery_Channel_logo.svg/500px-Discovery_Channel_logo.svg.png" group-title="Bufaloweb",Discovery
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Discovery_Channel_logo.svg/500px-Discovery_Channel_logo.svg.png" group-title="bufalo1",Discovery
 https://s2.bufaloweb.com/bufalo24/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Discovery_Kids_Logo_%281997%29.png" group-title="Bufaloweb",Discovery Kids
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Discovery_Kids_Logo_%281997%29.png" group-title="bufalo1",Discovery Kids
 https://s2.bufaloweb.com/bufalo21/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Disney_Junior_2019_logo.png/500px-Disney_Junior_2019_logo.png" group-title="Bufaloweb",Disney Jr
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Disney_Junior_2019_logo.png/500px-Disney_Junior_2019_logo.png" group-title="bufalo1",Disney Jr
 https://s2.bufaloweb.com/bufalo19/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports.png" group-title="Bufaloweb",DSports 1
+#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports.png" group-title="bufalo1",DSports 1
 https://s2.bufaloweb.com/bufalo9/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports_2.png" group-title="Bufaloweb",DSports 2
+#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports_2.png" group-title="bufalo1",DSports 2
 https://s2.bufaloweb.com/bufalo10/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports_Plus.png" group-title="Bufaloweb",DSports+
+#EXTINF:-1 tvg-logo="https://deportestvhd2.com/img/logo-canal/DSports_Plus.png" group-title="bufalo1",DSports+
 https://s2.bufaloweb.com/bufalo11/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN 2
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 2
 https://s2.bufaloweb.com/bufalo4/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN 3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 3
 https://s2.bufaloweb.com/bufalo5/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN 4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 4
 https://s2.bufaloweb.com/bufalo6/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN 5
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 5
 https://s2.bufaloweb.com/bufalo7/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN 6
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 6
 https://s2.bufaloweb.com/bufalo8/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN 7
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN 7
 https://s2.bufaloweb.com/bufalo12/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="Bufaloweb",ESPN Colombia
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/500px-ESPN_wordmark.svg.png" group-title="bufalo1",ESPN Colombia
 https://s2.bufaloweb.com/bufalo3/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Bufaloweb",Eventos Deportivos
+#EXTINF:-1 group-title="bufalo1",Eventos Deportivos
 https://s2.bufaloweb.com/bufalo51/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Evil_Angel_logo.svg/500px-Evil_Angel_logo.svg.png" group-title="Bufaloweb",Evil Angel
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Evil_Angel_logo.svg/500px-Evil_Angel_logo.svg.png" group-title="bufalo1",Evil Angel
 https://s2.bufaloweb.com/bufalo27/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="Bufaloweb",HBO
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="bufalo1",HBO
 https://s2.bufaloweb.com/bufalo15/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="Bufaloweb",HBO 2
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="bufalo1",HBO 2
 https://s2.bufaloweb.com/bufalo1/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="Bufaloweb",HBO Family
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="bufalo1",HBO Family
 https://s2.bufaloweb.com/bufalo16/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_History_Channel_logo.png/500px-The_History_Channel_logo.png" group-title="Bufaloweb",History
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_History_Channel_logo.png/500px-The_History_Channel_logo.png" group-title="bufalo1",History
 https://s2.bufaloweb.com/bufalo26/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/National_Geographic_Logo_2016.png/500px-National_Geographic_Logo_2016.png" group-title="Bufaloweb",National Geographic
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/National_Geographic_Logo_2016.png/500px-National_Geographic_Logo_2016.png" group-title="bufalo1",National Geographic
 https://s2.bufaloweb.com/bufalo29/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Nickelodeon.png" group-title="Bufaloweb",Nickelodeon
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Nickelodeon.png" group-title="bufalo1",Nickelodeon
 https://s2.bufaloweb.com/bufalo20/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_RCN_logo.svg/500px-Canal_RCN_logo.svg.png" group-title="Bufaloweb",RCN
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_RCN_logo.svg/500px-Canal_RCN_logo.svg.png" group-title="bufalo1",RCN
 https://s2.bufaloweb.com/bufalo23/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Space_logo.svg/500px-Space_logo.svg.png" group-title="Bufaloweb",Space
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Space_logo.svg/500px-Space_logo.svg.png" group-title="bufalo1",Space
 https://s2.bufaloweb.com/bufalo17/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/TNT_logo_%282002-2011%29.png/500px-TNT_logo_%282002-2011%29.png" group-title="Bufaloweb",TNT
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/TNT_logo_%282002-2011%29.png/500px-TNT_logo_%282002-2011%29.png" group-title="bufalo1",TNT
 https://s2.bufaloweb.com/bufalo18/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/TyC_Sports_logo.svg/500px-TyC_Sports_logo.svg.png" group-title="Bufaloweb",TyC Sports
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/TyC_Sports_logo.svg/500px-TyC_Sports_logo.svg.png" group-title="bufalo1",TyC Sports
 https://s2.bufaloweb.com/bufalo13/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Win_Sports_logo.svg/500px-Win_Sports_logo.svg.png" group-title="Bufaloweb",Win Sports
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Win_Sports_logo.svg/500px-Win_Sports_logo.svg.png" group-title="bufalo1",Win Sports
 https://s2.bufaloweb.com/bufalo55/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Win_Sports_logo.svg/500px-Win_Sports_logo.svg.png" group-title="Bufaloweb",Win Sports+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Win_Sports_logo.svg/500px-Win_Sports_logo.svg.png" group-title="bufalo1",Win Sports+
 https://s2.bufaloweb.com/bufalo56/tracks-v1a1/mono.ts.m3u8
 
 
