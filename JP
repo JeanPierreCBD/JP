@@ -451,10 +451,10 @@ https://s2.bufaloweb.com/bufalo29/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="bufalo1",Nickelodeon
 https://s2.bufaloweb.com/bufalo20/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Canal_RCN_2023-present.svg/revision/latest?cb=20261101012643" group-title="bufalo1",RCN
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d5/Canal_RCN_%282019-Dec%29.svg/revision/latest/scale-to-width-down/1000?cb=20210426191756&path-prefix=es" group-title="bufalo1",RCN
 https://s2.bufaloweb.com/bufalo23/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Space_%28LatAm%29_2013.svg/revision/latest?cb=20151205150840" group-title="bufalo1",Space
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/SpaceLogo.svg" group-title="bufalo1",Space
 https://s2.bufaloweb.com/bufalo17/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="bufalo1",TNT
