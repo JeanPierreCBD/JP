@@ -16,10 +16,10 @@
 #                           Lista IPTV
 # ═══════════════════════════════════════════════════════════════
 # ═══════════════════════════════════════════════════════════════
-#EXTINF:0 tvg-id="ENT Channel" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-channel.png", ENT Channel
+#EXTINF:0 tvg-id="ENT Channel" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp", ENT Channel
 #EXTVLCOPT:network-caching=1000
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:0 tvg-id="ENT Family" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-family.png", ENT Family
+#EXTINF:0 tvg-id="ENT Family" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/channels/ent-family.webp", ENT Family
 #EXTVLCOPT:network-caching=1000
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0 tvg-id="ENT Movies" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png", ENT Movies
