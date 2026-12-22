@@ -65,10 +65,10 @@ http://177.53.152.117:8000/play/a063/index.m3u8
 http://38.224.231.176:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="Atv+.pe" tvg-logo="https://i.ibb.co/Zz0gqVvC/Polish-20250204-204410025.jpg" group-title="NOTICIAS",ATV+ HD
-http://209.45.101.130:8040/play/a066/index.m3u8
+http://181.66.249.246:8000/play/a04d/index.m3u8
 
-::#EXTINF:-1 tvg-id="GlobalTv.pe" tvg-logo="https://i.ibb.co/jNbMgnW/Polish-20250204-204035712.jpg" group-title="NACIONAL",GLOBAL TV SD
-
+#EXTINF:-1 tvg-id="GlobalTv.pe" tvg-logo="https://i.ibb.co/jNbMgnW/Polish-20250204-204035712.jpg" group-title="NACIONAL",GLOBAL TV SD
+http://177.53.152.117:8000/play/a065/index.m3u8
 
 ::#EXTINF:-1 tvg-logo="https://i.ibb.co/zSMmR9x/Polish-20230502-171401786.jpg" group-title="NACIONAL",NATIVA TV
 
